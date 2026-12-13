@@ -1,0 +1,64 @@
+ÜNİVERSİTE TEKNOLOJİ KULÜBÜ
+KURULUŞ, ÜYELİK VE YÖNETİM ESASLARI
+Sürüm: 1.0
+Belge türü: Eğitim amaçlı, özgün örnek yönerge
+
+1. AMAÇ VE KAPSAM
+Üniversite Teknoloji Kulübü, öğrencilerin teknoloji alanındaki bilgi ve becerilerini geliştirmek, disiplinler arası iş birliğini desteklemek ve akademik öğrenmeyi uygulamalı etkinliklerle güçlendirmek amacıyla faaliyet gösteren örnek bir öğrenci topluluğudur. Bu yönerge; kulübün amaçlarını, üyelik koşullarını, yönetim organlarını, toplantı düzenini ve karar alma süreçlerini açıklar.
+
+Bu metin gerçek bir üniversitenin resmî yönetmeliği değildir. Projede RAG sisteminin belgeye dayalı yanıt üretmesini ölçmek amacıyla hazırlanmış kurgusal ve özgün bir örnektir.
+
+2. KULÜBÜN AMAÇLARI
+Kulübün temel amaçları şunlardır:
+- Yazılım, yapay zekâ, veri bilimi, siber güvenlik farkındalığı ve elektronik alanlarında güvenli, etik ve sorumlu öğrenmeyi desteklemek.
+- Öğrencilerin proje geliştirme, sunum yapma ve ekip çalışması becerilerini geliştirmek.
+- Alanında uzman konuşmacılarla söyleşi ve teknik seminerler düzenlemek.
+- Başlangıç seviyesindeki öğrencilerin katılımını kolaylaştıran atölyeler yürütmek.
+- Üniversite içindeki öğrenci toplulukları ve akademik birimlerle ortak etkinlikler gerçekleştirmek.
+- Üretilen öğrenci projelerinde kişisel verilerin korunmasına, telif haklarına ve akademik dürüstlüğe dikkat edilmesini teşvik etmek.
+
+Kulüp faaliyetleri eğitim ve farkındalık odaklıdır. Üyelerden herhangi bir sisteme izinsiz erişmeleri, kişisel veri toplamaları veya başkalarının çalışmalarını izinsiz kullanmaları istenemez.
+
+3. ÜYELİK KOŞULLARI
+Üniversitede öğrenim gören öğrenciler kulübe üye olmak için başvurabilir. Başvuru sırasında öğrencinin adı, iletişim adresi, bölüm bilgisi ve ilgi alanı alınır. Bu bilgiler yalnızca üyelik ve etkinlik duyuruları amacıyla kullanılır. Üyelik başvurusu kulüp yönetim kurulu tarafından değerlendirilir.
+
+Üyelik gönüllülük esasına dayanır. Üyeler kulüp etkinliklerine katılabilir, çalışma gruplarında görev alabilir ve genel kurul toplantılarında görüş bildirebilir. Üyelikten ayrılmak isteyen öğrenci kulüp yönetimine yazılı bildirimde bulunabilir. Ayrılma talebi alındığında üyelik kaydı güncellenir.
+
+Üyelerden beklenen davranışlar:
+- Diğer üyelerin görüşlerine saygı göstermek.
+- Etkinlik alanlarında iş sağlığı ve güvenliği kurallarına uymak.
+- Kulübün ortak ekipmanlarını özenli kullanmak.
+- Etkinliklerde fotoğraf veya video çekimi yapılırken izin ve mahremiyet kurallarına dikkat etmek.
+- Kulüp adına yapılan duyurularda doğru ve doğrulanabilir bilgi paylaşmak.
+
+4. YÖNETİM ORGANLARI
+Kulübün temel organları Genel Kurul ve Yönetim Kuruludur.
+
+4.1. Genel Kurul
+Genel Kurul, aktif üyelerden oluşur. Olağan genel kurul toplantısı her akademik yılın güz döneminde yapılır. Toplantı tarihi, yeri ve gündemi en az yedi gün önce üyelere duyurulur. Genel Kurul; faaliyet raporunu değerlendirir, yönetim kurulu üyelerini seçer ve kulübün gelecek dönem öncelikleri hakkında görüş bildirir.
+
+4.2. Yönetim Kurulu
+Yönetim Kurulu beş asil üyeden oluşur. Kurul kendi üyeleri arasından bir başkan, bir başkan yardımcısı ve bir yazman belirler. Görev süresi bir akademik yıldır. Yönetim Kurulu ayda en az bir kez toplanır. Toplantı kararları karar defterine tarih ve karar numarasıyla kaydedilir.
+
+Yönetim Kurulunun görevleri:
+- Dönemlik faaliyet takvimini hazırlamak.
+- Üyelik başvurularını değerlendirmek.
+- Etkinlik sorumlularını ve çalışma gruplarını belirlemek.
+- Etkinlik bütçesi taslağını hazırlamak.
+- Dönem sonunda faaliyet raporu sunmak.
+
+5. TOPLANTI VE KARAR ALMA
+Yönetim Kurulu toplantıları başkanın çağrısıyla veya en az iki kurul üyesinin talebiyle yapılabilir. Toplantı yeter sayısı beş üyeden en az üçünün katılımıdır. Kararlar toplantıya katılanların salt çoğunluğuyla alınır. Oyların eşit olması hâlinde konu bir sonraki toplantıda yeniden değerlendirilir; eşitlik devam ederse öneri kabul edilmemiş sayılır.
+
+Toplantı notlarında katılımcılar, gündem maddeleri, alınan kararlar, sorumlular ve hedef tarihler bulunmalıdır. Kişisel nitelikteki gereksiz bilgiler toplantı notlarına yazılmamalıdır.
+
+6. ÇALIŞMA GRUPLARI
+Kulüp, ihtiyaç duyulan dönemlerde yazılım, yapay zekâ, tasarım, organizasyon ve iletişim çalışma grupları kurabilir. Her çalışma grubunun bir koordinatörü olur. Koordinatör, görev dağılımını yapar ve ilerleme durumunu Yönetim Kuruluna bildirir. Çalışma grupları kulüp adına harcama veya resmî açıklama yapmadan önce Yönetim Kurulundan onay alır.
+
+7. ETİK VE VERİ GİZLİLİĞİ
+Üyelik kayıtlarına yalnızca görev gereği erişmesi gereken yetkili kişiler erişebilir. Üye listeleri açık internet ortamında yayımlanamaz. Etkinlik kayıt formlarında yalnızca gerekli bilgiler istenir. Fotoğraf ve video paylaşımında ilgili kişilerin bilgilendirilmesi ve gerekli izinlerin alınması esastır.
+
+Kulüp üyeleri kaynak göstermeden içerik kopyalayamaz. Yapay zekâ araçlarından yararlanıldığında aracın kullanıldığı çalışma veya sunumda uygun biçimde belirtilmelidir. Yapay zekâ çıktıları doğrulanmadan kesin bilgi olarak sunulmamalıdır.
+
+8. YÜRÜRLÜK VE GÜNCELLEME
+Bu örnek yönerge, proje kapsamında oluşturulmuş kurgusal bir belgedir. Gerçek bir öğrenci topluluğunda kullanılmadan önce ilgili üniversitenin güncel mevzuatı ve yetkili birimlerinin kuralları esas alınarak yeniden düzenlenmelidir. Yönerge değişiklik önerileri Yönetim Kurulunca hazırlanır ve Genel Kurulun değerlendirmesine sunulur.

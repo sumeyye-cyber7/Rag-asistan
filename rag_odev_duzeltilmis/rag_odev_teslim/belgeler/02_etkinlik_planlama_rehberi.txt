@@ -1,0 +1,80 @@
+ÜNİVERSİTE TEKNOLOJİ KULÜBÜ
+ETKİNLİK PLANLAMA VE UYGULAMA REHBERİ
+Sürüm: 1.0
+Belge türü: Eğitim amaçlı, özgün örnek rehber
+
+1. REHBERİN AMACI
+Bu rehber, Üniversite Teknoloji Kulübünün seminer, atölye, proje tanıtımı ve teknik gezi gibi etkinliklerini planlama ve yürütme sürecini tanımlar. Amaç; görevlerin önceden belirlenmesi, kaynakların verimli kullanılması, katılımcı güvenliğinin gözetilmesi ve etkinlik sonrasında ölçülebilir bir değerlendirme yapılmasıdır.
+
+Bu metin gerçek bir üniversitenin resmî prosedürü değildir. Ödev kapsamında oluşturulmuş kurgusal ve özgün bir eğitim belgesidir.
+
+2. ETKİNLİK TÜRLERİ
+Kulüp aşağıdaki etkinlik türlerini düzenleyebilir:
+- Seminer: Bir konu hakkında konuşmacı sunumu ve soru-cevap bölümünden oluşur.
+- Atölye: Katılımcıların eğitmen eşliğinde uygulama yaptığı etkinliktir.
+- Proje tanıtımı: Öğrenci ekiplerinin geliştirdikleri çalışmaları sunduğu oturumdur.
+- Teknik gezi: Bir kurum veya laboratuvarın önceden izin alınarak ziyaret edilmesidir.
+- Tanışma toplantısı: Yeni üyelerin kulübü ve çalışma gruplarını tanımasını sağlar.
+
+3. ETKİNLİK ÖNERİSİ VE ONAY SÜRECİ
+Etkinlik önerisi, etkinlik tarihinden en az 15 gün önce Etkinlik Sorumlusuna iletilir. Öneride etkinliğin adı, amacı, hedef kitlesi, tahmini katılımcı sayısı, tarih aralığı, mekân ihtiyacı, konuşmacı bilgisi, teknik gereksinimleri ve tahmini bütçesi bulunur.
+
+Etkinlik Sorumlusu öneriyi ilk incelemeden geçirir ve Yönetim Kuruluna sunar. Yönetim Kurulu; etkinliğin kulüp amaçlarına uygunluğunu, takvim çakışmalarını, bütçe imkânlarını ve güvenlik gereksinimlerini değerlendirir. Onaylanmayan etkinlik için gerekçeli geri bildirim verilir. Onaylanan etkinlik için bir yürütme ekibi ve görev dağılımı oluşturulur.
+
+4. ZAMAN ÇİZELGESİ
+Etkinlik hazırlığında aşağıdaki asgari takvim önerilir:
+- Etkinlikten 15 gün önce: Önerinin ve gerekli bilgilerin teslim edilmesi.
+- Etkinlikten 10 gün önce: Mekân ve konuşmacı teyidinin yapılması.
+- Etkinlikten 7 gün önce: Duyurunun yayımlanması ve kayıtların açılması.
+- Etkinlikten 3 gün önce: Teknik kontrol ve görevli toplantısı.
+- Etkinlik günü: Karşılama, uygulama ve kapanış süreçlerinin yürütülmesi.
+- Etkinlikten sonraki 3 gün içinde: Katılımcı geri bildirimlerinin ve gider kayıtlarının tamamlanması.
+
+Zaman çizelgesi etkinliğin kapsamına göre Yönetim Kurulu onayıyla değiştirilebilir.
+
+5. GÖREV VE SORUMLULUKLAR
+Etkinlik Sorumlusu genel koordinasyondan sorumludur. İletişim Sorumlusu duyuruları ve katılımcı bilgilendirmelerini hazırlar. Teknik Sorumlu sunum cihazı, internet bağlantısı ve gerekli yazılımları önceden kontrol eder. Lojistik Sorumlusu mekân düzeni, yönlendirme ve ihtiyaç listesini takip eder. Kayıt Sorumlusu katılımcı listesini yalnızca etkinlik amacıyla işler ve etkinlik sonrasında saklama gereksinimini değerlendirir.
+
+Bir kişi birden fazla görev üstlenebilir; ancak her görev için sorumlu kişi açıkça belirlenmelidir. Görev değişikliği yapılırsa ekip üyelerine zamanında haber verilmelidir.
+
+6. KATILIMCI KAYDI VE BİLGİLENDİRME
+Kayıt formunda etkinliğin gerektirdiği asgari bilgiler istenir. Ad-soyad ve iletişim bilgisi yalnızca kayıt, kapasite planlaması ve etkinlik duyurusu amacıyla alınabilir. Katılımcılardan gereksiz kimlik bilgileri, parola veya özel nitelikli kişisel veri istenmez.
+
+Kayıt formunda etkinliğin tarihi, yeri, süresi, kontenjanı, varsa ön koşulları ve iptal durumunda izlenecek iletişim kanalı açıklanır. Katılımcı listesi herkese açık biçimde paylaşılmaz. Etkinlik fotoğraflarının paylaşılacağı durumlarda katılımcılar önceden bilgilendirilir ve gerekli izin süreci işletilir.
+
+7. MEKÂN VE TEKNİK HAZIRLIK
+Mekân seçilirken katılımcı kapasitesi, erişilebilirlik, havalandırma, oturma düzeni ve acil çıkışların açık tutulması dikkate alınır. Etkinlikten önce salon sorumlusu ile mekânın kullanım koşulları teyit edilir.
+
+Teknik kontrol listesi:
+- Sunum bilgisayarı ve projeksiyon/ekran bağlantısı kontrol edilir.
+- Mikrofon ve ses sistemi gerekiyorsa denenir.
+- Kullanılacak yazılımlar önceden kurulur veya erişim izinleri kontrol edilir.
+- İnternet gereksinimi varsa bağlantı önceden test edilir.
+- Yedek sunum dosyası çevrimdışı erişilebilir biçimde bulundurulur.
+- Etkinlik başlangıcında katılımcılara mekân kuralları ve acil çıkış bilgisi hatırlatılır.
+
+Teknik aksaklık durumunda Teknik Sorumlu, önceden belirlenen yedek planı uygular. Katılımcıların kişisel cihazlarına izinsiz yazılım yüklenmez ve hesap bilgileri istenmez.
+
+8. BÜTÇE VE HARCAMA KAYDI
+Etkinlik bütçesi; ulaşım, basılı materyal, ikram, teknik ihtiyaç ve varsa konuşmacı giderleri gibi kalemlerden oluşabilir. Harcama yapılmadan önce Yönetim Kurulunun onayı alınır. Her harcama için tarih, açıklama, tutar ve belge bilgisi kaydedilir. Onaylanmamış harcamalar kulüp bütçesinden karşılanmış kabul edilmez.
+
+Etkinlik sonrasında planlanan ve gerçekleşen giderler karşılaştırılır. Bütçe farklarının nedeni kısa bir açıklamayla rapora eklenir.
+
+9. ETKİNLİK GÜNÜ AKIŞI
+Etkinlik ekibi başlangıçtan önce mekânda hazır bulunur. Kayıt masası katılımcıları karşılar ve yalnızca gerekli kayıt kontrolünü yapar. Etkinlik Sorumlusu programın zamanında başlamasını ve konuşmacı/katılımcı iletişimini koordine eder. Teknik Sorumlu sunum boyunca teknik destek sağlar.
+
+Program sonunda soru-cevap bölümü yürütülür, katılımcılara geri bildirim formu iletilir ve mekân düzenli biçimde teslim edilir. Kayıt listesi ve etkinlik materyalleri yetkisiz kişilerin erişimine açık bırakılmaz.
+
+10. İPTAL VE DEĞİŞİKLİK
+Konuşmacı, mekân veya teknik koşullarda önemli bir değişiklik olduğunda Yönetim Kurulu bilgilendirilir. Etkinliğin ertelenmesi veya iptal edilmesi gerekiyorsa katılımcılara mümkün olan en kısa sürede kayıt sırasında belirtilen iletişim kanalı üzerinden duyuru yapılır. Yeni tarih belirlenirse katılımcıların katılım durumlarını yeniden bildirmelerine imkân tanınır.
+
+11. ETKİNLİK SONRASI DEĞERLENDİRME
+Etkinlikten sonraki üç gün içinde kısa bir değerlendirme raporu hazırlanır. Raporda kayıtlı katılımcı sayısı, fiilen katılan kişi sayısı, programın gerçekleşme durumu, teknik veya lojistik aksaklıklar, bütçe özeti ve katılımcı geri bildirimlerinden çıkan temel sonuçlar yer alır.
+
+Başarı yalnızca katılımcı sayısıyla ölçülmez. Etkinlik hedefinin gerçekleşmesi, içerik kalitesi, erişilebilirlik ve katılımcı memnuniyeti de değerlendirilir. Rapor, bir sonraki etkinliğin planlanmasında kullanılmak üzere kulüp arşivinde saklanır.
+
+12. ÖRNEK UYGULAMA
+Örnek: “Python'a Giriş Atölyesi” için 25 kişilik kontenjan planlanmıştır. Etkinlik önerisi en az 15 gün önce sunulur. Yönetim Kurulu onayından sonra bilgisayar laboratuvarı teyit edilir, duyuru yedi gün önce yayımlanır ve teknik kontrol üç gün önce yapılır. Etkinlik günü kayıt, kısa anlatım, uygulama ve soru-cevap bölümleri yürütülür. Sonraki üç gün içinde geri bildirimler ve giderler değerlendirilerek rapor hazırlanır.
+
+13. SON NOT
+Bu rehber proje amacıyla hazırlanmış örnek bir dokümandır. Gerçek etkinliklerde üniversitenin güncel kuralları, mekân sorumlularının talimatları ve yürürlükteki mevzuat önceliklidir.
